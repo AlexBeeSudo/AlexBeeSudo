@@ -21,7 +21,7 @@ Hands-on course: 5 guided labs + 5 independent challenges in an Ubuntu 22.04 env
 ---
 
 ## 📫 Connect with me
-[LinkedIn]((https://www.linkedin.com/in/alexandria-brooks-95193315a/))
+[LinkedIn](https://www.linkedin.com/in/alexandria-brooks-95193315a/)
 
 <!--
 **AlexBeeSudo/AlexBeeSudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
